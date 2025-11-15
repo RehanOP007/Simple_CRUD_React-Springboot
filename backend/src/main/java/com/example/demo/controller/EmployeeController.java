@@ -23,8 +23,6 @@ import com.example.demo.model.Employee;
 import com.example.demo.service.EmployeeService;
 
 
-
-
 @CrossOrigin
 @RestController
 @RequestMapping("/api/employees")

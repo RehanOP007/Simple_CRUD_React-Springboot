@@ -46,6 +46,8 @@ export default function EmployeeList() {
               <TableCell>Name</TableCell>
               <TableCell>Designation</TableCell>
               <TableCell>Email</TableCell>
+              <TableCell>Bday</TableCell>
+              <TableCell>Address</TableCell>
               <TableCell>Status</TableCell>
               <TableCell>Join Date</TableCell>
               <TableCell>Exit Date</TableCell>
@@ -59,6 +61,8 @@ export default function EmployeeList() {
                 <TableCell>{emp.name}</TableCell>
                 <TableCell>{emp.designation}</TableCell>
                 <TableCell>{emp.email}</TableCell>
+                <TableCell>{emp.bday}</TableCell>
+                <TableCell>{emp.address}</TableCell>
                 <TableCell>{emp.status}</TableCell>
                 <TableCell>{emp.joinDate}</TableCell>
                 <TableCell>{emp.exitDate || "-"}</TableCell>

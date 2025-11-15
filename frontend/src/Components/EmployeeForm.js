@@ -14,6 +14,8 @@ export default function EmployeeForm() {
     name: "",
     designation: "",
     email: "",
+    bday:"",
+    address:"",
     joinDate: "",
     exitDate: "",
     status: "ACTIVE",
@@ -69,6 +71,25 @@ export default function EmployeeForm() {
           fullWidth
           margin="normal"
           value={employee.email}
+          onChange={handleChange}
+        />
+
+        <TextField
+          label="Bday"
+          name="bday"
+          type="date"
+          fullWidth
+          margin="normal"
+          value={employee.bday}
+          onChange={handleChange}
+        />
+
+        <TextField
+          label="Address"
+          name="address"
+          fullWidth
+          margin="normal"
+          value={employee.address}
           onChange={handleChange}
         />
 

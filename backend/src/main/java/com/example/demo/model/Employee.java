@@ -25,6 +25,8 @@ public class Employee {
     private String name;
     private String designation;
     private String email;
+    private LocalDate bday;
+    private String address;
 
     private LocalDate joinDate;
     private LocalDate exitDate;    // null = still working

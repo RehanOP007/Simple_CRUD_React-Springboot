@@ -61,6 +61,8 @@ public class EmployeeService {
         emp.setName(updated.getName());
         emp.setDesignation(updated.getDesignation());
         emp.setEmail(updated.getEmail());
+        emp.setAddress(updated.getAddress());
+        emp.setBday(updated.getBday());
         emp.setJoinDate(updated.getJoinDate());
         emp.setExitDate(updated.getExitDate());
 
